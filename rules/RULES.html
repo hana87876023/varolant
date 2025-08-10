@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rules</title>
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="rulesno.js" />
+</head>
+<body>
+    <header>
+        <div class="header_logo">
+            <p>VALORANT.html</p>
+        </div>
+        <nav>
+            <ul class="list_nav_header">
+                <li>
+                    <a href="">what is valorant</a>
+                </li>
+                <li>
+                    <a href="">FAQ</a>
+                </li>
+            </ul>
+            <div class="burger">
+            </div>
+            <div class="menu">
+                <ul class="nav_menu_ul">
+                    <li class="nav_menu_li"><a href="../index.html"><h1>TOP</h1></a></li>
+                    <li class="nav_menu_li"><a href="../character/index.html"><h2>CHARACTER</h2></a></li>
+                    <li class="nav_menu_li"><a href="../map/index.html"><h3>MAP</h3></a></li>
+                    <li class="nav_menu_li"><a href="#"><h4>RULE</h4></a></li>
+                    <li class="nav_menu_li"><a href="../weapons/WEAPONS.html"><h5>WEAPONS</h5></a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="bg"></div>
+        <div class="bg bg2"></div>
+        <div class="bg bg3"></div>
+        <div class="content">
+        </div>
+
+        <article class="rules">
+            <p><h6 class="article-header__heading">VALORANT RULES</h6></p>
+            <article class="Basic-Rules">
+                <h7 class="article-1">Basic Rules: 5vs5 match with the first team to complete 13 rounds wins</h7><br>
+                <h8 class="article-2"><p>The basic rules of "Vallorant" are the same as those in "Counter-Strike" type FPS games, namely the bomb mode, where the players are divided into 5-on-5 teams of attackers and defenders, with the attackers aiming to blow up one of several targets on the map and the defenders aiming to stop them.</p>
+                    　<p>Each match consists of 25 rounds, with the offensive and defensive teams changing after the first 12 rounds. The team that wins the final 13 rounds is the eventual winner of the match. The victory conditions for each round are as follows.</p>
+                    <p>[Condition 1: The defending team is annihilated.</p>
+                    <p>[Condition 2: Place a bomb (spike) within 100 seconds and successfully detonate it without being disarmed.</p>
+                    <p>The attacker wins even if all the players are killed after the bomb is placed and the defender fails to disarm it in time.</p>
+                    <p>[Condition 1: The attacker is killed before the bomb is placed.</p>
+                    <p>[Defender's Victory Condition 2: The attacker finishes without allowing the bomb to be placed within the 100-second time limit.</p>
+                    <p>[Condition 3: The defender successfully disarms the bomb during the countdown after it is placed.</p>
+                    <p>Equipment and funds acquired up to that point (see below) are reset once when the offensive and defensive sides change sides.
+                    If the score is 12-12, the 25th round is played in overtime to settle the game.</p></h8>
+            </article>
+            <video controls width="800px" src="../rules/movie/Moke2.mp4" ></video>
+            <p>If the spike cannot be released in time, the game is lost.</p>
+
+            <article class="Basic-Rules2">
+                <h9 class="article-3">Combination of severe shooting and skill system</h9><br>
+                <h10 class="article-4">
+                    <p> time to kill (TTK) in this game is very short, and a headshot is almost always a one-shot kill, and three or four rifle shots can kill you, even if they are not to the head.
+　                  And since it is easy for bullets to miss when shooting while moving, it is better to stop and shoot to be sure of hitting the target. For this reason, it is important to detect the opponent's position through footsteps and skills and attack quickly, while at the same time avoiding giving away the opponent's position until the last possible moment.</p>
+                    <p>The hitboxes of each character are identical. This eliminates any advantage or disadvantage in hit detection due to differences in character.</p>
+                    <p>depends on the weapon and the part of the body (torso/head/legs) hit, and does not change depending on the character.</p>
+                    <p>Health (stamina) is 100 and the same for all characters. Sage can heal himself and his companions with his recovery skill, and Phoenix can also heal using the fire damage from his skill (see below).</p>
+                    <P>Some of the skills are damaging, but the basic design is to "create favorable situations for shooting down the enemy by using skills.</P>
+                    <P>For this reason, there are many skills to detect the enemy's position, to drive them out of obstacles, or to move in a concealed manner.</P>
+                    <p>Moving while holding down the shift key allows you to walk slowly, killing the sound of your footsteps.</p>
+                    <p>It is recommended to use a headset to listen carefully to the sounds you are making and the sounds of other players.</p>
+                </h10>
+            </article>
+        </article>
+        <video controls width="800px" src="../rules/movie/Moke.mp4" ></video><br>
+        <h11 class="article-5">Use a wide variety of abilities to get ahead in the game!</h11>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.6.1.min.js" integrity="sha256-o88AwQnZB+VDvE9tvIXrMQaPlFFSUTR+nldQm1LuPXQ=" crossorigin="anonymous"></script>
+        <script>
+            $('.burger').click(function () {
+                $(".menu").toggleClass("is-active");
+                $(".burger").toggleClass("is-active");
+            });
+        </script>
+</body>
+</html>

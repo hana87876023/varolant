@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Zen+Antique&display=swap");
+* {
+    margin: 100;
+    padding: 40;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    color: rgb(245, 233, 233);
+}
+
+body{
+    background-color:#ccc;
+}
+
+a {
+    color: #000;
+    text-decoration: none;
+}
+
+.burger {
+    width: 40px;
+    height: 40px;
+    background-image: url(images/burger.svg);
+    background-size: 24px;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0 0 0 80px;
+    cursor: pointer;
+    border-radius: 4px;
+    position: relative;
+    z-index: 2;
+}
+.burger:hover {
+    background-color: #ddd;
+}
+.burger.is-active {
+    background-image: url(images/close.svg);
+}
+
+.menu{
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25vw;
+    height: 50vh;
+    background-color: #000;
+    background-size: 25% 50%;
+    opacity:0.7;
+    position: fixed;
+    top: 2vh;
+    right: 4vw;
+    z-index: 1;
+    display: none;
+}
+h1 {
+    color: #fff;
+    border-bottom: 6px double #fff;
+}
+h2 {
+    color: #fff;
+    border-bottom: 6px double #fff;
+}
+h3 {
+    margin-top: 3vh;
+    color: #fff;
+    border-bottom: 6px double #fff;
+}
+h4 {
+    color: #fff;
+    border-bottom: 6px double #fff;
+}
+h5 {
+    margin-top: 3vh;
+    color: #fff;
+    border-bottom: 6px double #fff;
+}
+
+.menu.is-active{
+    display: flex;
+}
+
+header{
+    height: 80px;
+    background-color: #ccc;
+    display: flex;
+    align-items: center;
+    padding: 0 90px;
+    
+}
+.header_logo img{
+    height: 24px;
+}
+.list_nav_header {
+    display: flex;
+    align-items: center;
+    gap: 40px;    
+}
+header nav {
+    display: flex;
+    align-items: center;
+    margin: 0 0 0 auto;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    background-image: url("./images/main.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+
+
+.title {
+    position: absolute;
+    top: 15%;
+    left: 50%;
+    font-size: 8em;
+    transform: translateX(-100%);
+    opacity: 0;
+    z-index: 2;
+}
+
+main{
+    position: relative;
+    top: 600px;
+    height: 165vh;
+    width: 100vh;
+    left: 200px;
+    z-index: 60;
+    background-color: rgb(0, 0, 0,0.5);
+}
+
+.ouline{
+    position: absolute;
+    font-size: 1rem;
+    top: 60%;
+    z-index: 99;
+    letter-spacing: 0.05px;
+    opacity: 0.5;
+    transition: 5s;
+    color: #010079;
+    text-shadow: 0 0 5px white;
+    padding: 0.3em 0.5em;
+    background: -webkit-repeating-linear-gradient(-45deg, #cce7ff, #cce7ff 3px, #e9f4ff 3px, #e9f4ff 7px);
+    background: repeating-linear-gradient(-45deg, #cce7ff, #cce7ff 3px, #e9f4ff 3px, #e9f4ff 7px);
+}
+
+
+.outline-1{
+    font-size: 3rem;
+    color: #fff;
+}
+.ouline-2{
+    color: #fff;
+    text-decoration: underline;
+}
+
+.title.active {
+    opacity: 2;
+    transition: all 3s;
+}
+
+
+section {
+    position: relative;
+    height: 200vh;
+    width: 200vh;
+    z-index: 1;
+}
+
+.img-wrap {
+    position: relative;
+    top: 60%;
+    /* leftはapp.jsで付加される */
+    height: 20%;
+    width: 40%;
+    opacity: 0;
+}
+
+.img-wrap.active {
+    width: 55vw;
+    opacity: 1;
+    transition: opacity 0.75s, width 1s;
+}
+
+.img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 230px;
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    transform: scale(1.21);
+}
+
+.img-wrap.active>.img {
+    transform: scale(1);
+    transition: 1s ease-out;
+}
+
+.text01 {
+    position: absolute;
+    font-size: 1rem;
+    top: 70%;
+    z-index: 50;
+    letter-spacing: 0.05px;
+    opacity: 0.5;
+    transition: 5s;
+    color: #010079;
+    text-shadow: 0 0 5px white;
+    padding: 0.3em 0.5em;
+    background: -webkit-repeating-linear-gradient(-45deg, #cce7ff, #cce7ff 3px, #e9f4ff 3px, #e9f4ff 7px);
+    background: repeating-linear-gradient(-45deg, #cce7ff, #cce7ff 3px, #e9f4ff 3px, #e9f4ff 7px);
+}
+
+h2.active {
+    opacity: 1;
+    transition: opacity 4s;
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Bikes - 究極のライディング体験</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <circle cx="6" cy="19" r="3" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="18" cy="19" r="3" stroke="currentColor" stroke-width="2"/>
+                    <path d="M12 5L8 19h8l-4-14z" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                <span>BIKES</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">ホーム</a></li>
+                <li><a href="#models">モデル</a></li>
+                <li><a href="#features">特徴</a></li>
+                <li><a href="#contact">お問い合わせ</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="hero-subtitle">革新的な</span>
+                    バイクコレクション
+                </h1>
+                <p class="hero-description">
+                    未来へ駆け抜ける。美しさと性能が融合した、究極のライディング体験。
+                </p>
+                <div class="hero-actions">
+                    <button class="btn-primary">コレクションを見る</button>
+                    <button class="btn-secondary">詳細を見る</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-bike-showcase">
+                    <div class="bike-silhouette"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="models-preview" id="models">
+            <div class="container">
+                <h2 class="section-title">モデル一覧</h2>
+                <div class="models-grid">
+                    <div class="model-card" data-model="urban">
+                        <div class="model-image">
+                            <div class="model-placeholder urban-bike"></div>
+                        </div>
+                        <h3>Urban Rider</h3>
+                        <p>都市部での快適な移動を追求したエレガントなデザイン</p>
+                        <a href="urban.html" class="model-link">詳細を見る</a>
+                    </div>
+                    <div class="model-card" data-model="sport">
+                        <div class="model-image">
+                            <div class="model-placeholder sport-bike"></div>
+                        </div>
+                        <h3>Sport Elite</h3>
+                        <p>スピードと精密性を極めたハイパフォーマンスモデル</p>
+                        <a href="sport.html" class="model-link">詳細を見る</a>
+                    </div>
+                    <div class="model-card" data-model="adventure">
+                        <div class="model-image">
+                            <div class="model-placeholder adventure-bike"></div>
+                        </div>
+                        <h3>Adventure Pro</h3>
+                        <p>どんな地形でも対応する堅牢で信頼性の高い設計</p>
+                        <a href="adventure.html" class="model-link">詳細を見る</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="container">
+                <h2 class="section-title">革新的な特徴</h2>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                <path d="M13 2L3 14h9l-1 8 10-12H12l1-8z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>電動アシスト</h3>
+                        <p>最新のバッテリー技術による長距離走行</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2L2 7v10c0 5.55 3.84 9.74 9 11 5.16-1.26 9-5.45 9-11V7l-10-5z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>セキュリティ</h3>
+                        <p>スマートロック機能とGPS追跡システム</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>軽量設計</h3>
+                        <p>カーボンファイバー採用による軽量化</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container">
+                <h2>あなたにぴったりのバイクを見つけよう</h2>
+                <p>専門スタッフがあなたのライフスタイルに最適なモデルをご提案します</p>
+                <button class="btn-primary large">無料相談を始める</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                        <circle cx="6" cy="19" r="3" stroke="currentColor" stroke-width="2"/>
+                        <circle cx="18" cy="19" r="3" stroke="currentColor" stroke-width="2"/>
+                        <path d="M12 5L8 19h8l-4-14z" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    <span>BIKES</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#privacy">プライバシーポリシー</a>
+                    <a href="#terms">利用規約</a>
+                    <a href="#support">サポート</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Premium Bikes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

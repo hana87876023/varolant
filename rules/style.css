@@ -1,0 +1,234 @@
+body{
+    background-color:transparent;
+}
+@font-face {
+    font-family: 'valovalofont';
+    src: url('../rules/valofont/Valofont.ttf') format('truetype');
+    }
+@font-face {
+    font-family: 'rimouski';
+    src: url('../rules/rimouski/rimouski.otf') format('opentype');
+}
+
+
+a {
+    color: #000;
+    text-decoration: none;
+}
+
+.burger {
+    width: 40px;
+    height: 40px;
+    background-image: url(img/burger.svg);
+    background-size: 24px;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0 0 0 80px;
+    cursor: pointer;
+    border-radius: 4px;
+    position: relative;
+    z-index: 2;
+}
+.burger:hover {
+    background-color: #ddd;
+}
+.burger.is-active {
+    background-image: url(img/close.svg);
+}
+
+.menu{
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25vw;
+    height: 50vh;
+    background-color: #000;
+    background-size: 25% 50%;
+    opacity:0.7;
+    position: fixed;
+    top: 2vh;
+    right: 4vw;
+    z-index: 1;
+    display: none;
+}
+h1 {
+    color: #fff;
+    border-bottom: 6px double #fff;
+}
+h2 {
+    color: #fff;
+    border-bottom: 6px double #fff;
+}
+h3 {
+    margin-top: 3vh;
+    color: #fff;
+    border-bottom: 6px double #fff;
+}
+h4 {
+    color: #fff;
+    border-bottom: 6px double #fff;
+}
+h5 {
+    margin-top: 3vh;
+    color: #fff;
+    border-bottom: 6px double #fff;
+}
+
+.menu.is-active{
+    display: flex;
+}
+
+header{
+    position: sticky;   
+    top: 0;   
+    z-index: 999;
+    width: 100%;
+    height: 80px;
+    background-color: #ccc;
+    display: flex;
+    align-items: center;
+    padding: 0 90px;
+    font-family: 'valovalofont', sans-serif
+}
+.header_logo img{
+    height: 24px;
+}
+.list_nav_header {
+    display: flex;
+    align-items: center;
+    gap: 40px;    
+}
+header nav {
+    display: flex;
+    align-items: center;
+    margin: 0 0 0 auto;
+}
+p {
+    margin: 1.5em 0px;
+}
+main{
+    
+    background-color:transparent;
+    overflow-wrap: break-word;
+    margin: 0px;
+    margin-left: 30vh;
+    margin-right: 30vh;
+}
+.container {
+    display: flex;
+    font-family:fantasy;
+    
+}
+.article-header__heading{
+    font-family: "Helvetica Neue", Helvetica, Arial, "Hiragino Kaku Gothic Pro", "ヒラギノ角ゴ Pro W3", Meiryo, メイリオ, "MS PGothic", sans-serif;
+    font-size: 60px;
+    font-size:5em;
+	line-height:0.95em;
+	font-weight:bold;
+	color: #FFF;
+	text-shadow: 0 0 0.2em rgba(0,0,0,1);
+    font-weight: 400;
+    line-height: 1.5;
+    color:#fff;
+    text-align: left;
+}
+.article-1{
+    font-family: "Helvetica Neue", Helvetica, Arial, "Hiragino Kaku Gothic Pro", "ヒラギノ角ゴ Pro W3", Meiryo, メイリオ, "MS PGothic", sans-serif;
+    font-size: 32px;
+    border-bottom: solid 2px #d6c8a5;
+    font-weight: 400;
+    line-height: 1.5;
+    color:#fff;
+    text-align: left;
+    font-family: 'rimouski',sans-serif
+}
+
+.article-2{
+    font-family: "Helvetica Neue", Helvetica, Arial, "Hiragino Kaku Gothic Pro", "ヒラギノ角ゴ Pro W3", Meiryo, メイリオ, "MS PGothic", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
+    color:#fff;
+    text-align: left;
+    font-family: 'rimouski',sans-serif
+}
+
+.Basic-Rules2{
+    margin-top: 30px;
+}
+
+.article-3{
+    font-family: "Helvetica Neue", Helvetica, Arial, "Hiragino Kaku Gothic Pro", "ヒラギノ角ゴ Pro W3", Meiryo, メイリオ, "MS PGothic", sans-serif;
+    font-size: 32px;
+    border-bottom: solid 2px #d6c8a5;
+    font-weight: 400;
+    line-height: 1.5;
+    color:#fff;
+    text-align: left;
+    font-family: 'rimouski',sans-serif
+}
+.article-4{
+    font-family: "Helvetica Neue", Helvetica, Arial, "Hiragino Kaku Gothic Pro", "ヒラギノ角ゴ Pro W3", Meiryo, メイリオ, "MS PGothic", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.5;
+    color:#fff;
+    text-align: left;
+    font-family: 'rimouski',sans-serif
+}
+.article-5{
+
+    font-family: "Helvetica Neue", Helvetica, Arial, "Hiragino Kaku Gothic Pro", "ヒラギノ角ゴ Pro W3", Meiryo, メイリオ, "MS PGothic", sans-serif;
+    font-size: 32px;
+    border-bottom: solid 2px #d6c8a5;
+    font-weight: 400;
+    line-height: 1.5;
+    color:#fff;
+    text-align: left;
+    font-family: 'rimouski',sans-serif
+}
+.mocken{
+    margin-left: 50vh;
+    margin-right: 50vh;
+}
+
+html {
+    height:100%;
+  }
+  
+  body {
+    margin:0;
+  }
+  
+  .bg {
+    animation:slide 9s ease-in-out infinite alternate;
+    background-image: linear-gradient(-60deg, rgba(255, 0, 0, 0.736) 50%, rgb(34, 33, 33) 50%);
+    bottom:0;
+    left:-50%;
+    opacity:.5;
+    position:fixed;
+    right:-50%;
+    top:0;
+    z-index:-1;
+  }
+  
+  .bg2 {
+    animation-direction:alternate-reverse;
+    animation-duration:12s;
+  }
+  
+  .bg3 {
+    animation-duration:15s;
+  }
+
+
+  
+  @keyframes slide {
+    0% {
+      transform:translateX(-25%);
+    }
+    100% {
+      transform:translateX(25%);
+    }
+  }
